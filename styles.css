@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    
+    display: flex;
+    justify-content: space-around;
+    padding: 25px 0 25px 0;
+}
+
+nav > ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+#logo{
+    height: 25px;
+}
+
+#lupa{
+    height: 25px;
+}
+
+main{
+    text-align: center;
+}
+
+h1{
+    font-size: 50px;
+    margin-bottom: 16px;
+}
+
+h2{
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+/* Estilo de botón reutilizable */
+.buy-button{
+ background-color: #636ccb;
+ width: 125px;
+ height: 30px;
+ border: none;
+ border-radius: 16px;
+ color: #fff;
+}
+
+/* Nuevos estilos para la sección de AirPods */
+#airpods {
+    text-align: center;
+    padding-top: 100px; /* Espacio para separar de la sección superior */
+    padding-bottom: 50px;
+}
+
+#airpods h1 {
+    font-size: 50px; /* Mismo tamaño de título */
+    margin-bottom: 16px;
+}
+
+#airpods h2 {
+    font-size: 12px; /* Mismo tamaño de subtítulo */
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+#airpods img {
+    /* Puedes ajustar el tamaño de la imagen de los airpods si es necesario */
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
